@@ -425,3 +425,61 @@ div[role="option"][aria-selected="true"] {
         line-height: 1.5;
     }
 }
+
+/* Submenú de Inicio. */
+[data-testid="stPopoverBody"]:has(.st-key-navigation_welcome) {
+    width: 200px;
+    min-width: 0 !important;
+    max-width: calc(100vw - 32px);
+    padding: 6px 0;
+    background-color: var(--color-white);
+    border: 1px solid #E6D4BB;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+[data-testid="stPopoverBody"]:has(.st-key-navigation_welcome)
+[data-testid="stVerticalBlock"] {
+    gap: 0;
+}
+
+[data-testid="stPopoverBody"]:has(.st-key-navigation_welcome) button {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 16px;
+    justify-content: flex-start;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 400;
+    text-align: left;
+}
+
+[data-testid="stPopoverBody"]:has(.st-key-navigation_welcome) button:hover,
+[data-testid="stPopoverBody"]:has(.st-key-navigation_welcome)
+button[data-testid="stBaseButton-primary"] {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+}
+
+.st-key-platform_navigation
+button[data-testid="stPopoverButton"][aria-expanded="true"] {
+    position: relative;
+    overflow: visible;
+}
+
+.st-key-platform_navigation
+button[data-testid="stPopoverButton"][aria-expanded="true"]::after {
+    content: "";
+    position: absolute;
+    top: calc(100% - 3px);
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-bottom: 10px solid var(--color-white);
+    pointer-events: none;
+}

@@ -56,7 +56,7 @@
 .welcome-hero {
     display: flex;
     align-items: flex-start;
-    min-height: clamp(340px, 25vw, 420px);
+    min-height: clamp(420px, 34vw, 560px);
     padding: 42px clamp(24px, 8vw, 128px);
     background-image:
         linear-gradient(
@@ -68,7 +68,7 @@
         ),
         var(--museum-image, none);
     background-size: cover;
-    background-position: center 45%;
+    background-position: center 25%;
     background-repeat: no-repeat;
 }
 

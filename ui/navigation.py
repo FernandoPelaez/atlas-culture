@@ -1,7 +1,7 @@
 import streamlit as st
 
 from atlas.artifacts import ArtifactError, read_report
-from ui import dashboard, header, historical, predictions, welcome
+from ui import about, dashboard, header, historical, predictions, welcome
 from ui.resources import monthly
 from ui.theme import apply_theme
 
@@ -9,6 +9,7 @@ PLATFORM_PAGES = {
     "analysis": dashboard.render,
     "records": historical.render,
     "prediction": predictions.render,
+    "about": about.render,
 }
 
 
