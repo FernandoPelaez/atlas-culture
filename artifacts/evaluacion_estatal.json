@@ -1,0 +1,111 @@
+{
+  "algoritmo": "HistGradientBoostingClassifier",
+  "granularidad": "entidad_federativa",
+  "horizonte_meses": 1,
+  "semilla": 42,
+  "niveles": [
+    "Baja",
+    "Media o alta"
+  ],
+  "variables_predictivas": 25,
+  "museos": 101,
+  "entidades": 31,
+  "periodos": {
+    "entrenamiento": {
+      "inicio": "1998-01",
+      "fin": "2022-09",
+      "observaciones": 8679
+    },
+    "validacion": {
+      "inicio": "2022-10",
+      "fin": "2024-09",
+      "observaciones": 744,
+      "cobertura": 1.0
+    },
+    "prueba": {
+      "inicio": "2024-10",
+      "fin": "2026-09",
+      "observaciones": 744,
+      "cobertura": 1.0
+    }
+  },
+  "validacion": {
+    "accuracy": 0.8145161290322581,
+    "balanced_accuracy": 0.8031813081644776,
+    "f1_macro": 0.8075039559631927,
+    "aciertos": 606,
+    "observaciones": 744,
+    "clasificacion": {
+      "Baja": {
+        "precision": 0.7974413646055437,
+        "recall": 0.8968824940047961,
+        "f1-score": 0.8442437923250564,
+        "support": 417.0
+      },
+      "Media o alta": {
+        "precision": 0.8436363636363636,
+        "recall": 0.709480122324159,
+        "f1-score": 0.770764119601329,
+        "support": 327.0
+      },
+      "accuracy": 0.8145161290322581,
+      "macro avg": {
+        "precision": 0.8205388641209537,
+        "recall": 0.8031813081644776,
+        "f1-score": 0.8075039559631927,
+        "support": 744.0
+      },
+      "weighted avg": {
+        "precision": 0.8177448117602186,
+        "recall": 0.8145161290322581,
+        "f1-score": 0.8119482910069665,
+        "support": 744.0
+      }
+    }
+  },
+  "prueba": {
+    "accuracy": 0.8696236559139785,
+    "balanced_accuracy": 0.86502849002849,
+    "f1_macro": 0.8658365417327402,
+    "aciertos": 647,
+    "observaciones": 744,
+    "clasificacion": {
+      "Baja": {
+        "precision": 0.8832951945080092,
+        "recall": 0.8935185185185185,
+        "f1-score": 0.8883774453394706,
+        "support": 432.0
+      },
+      "Media o alta": {
+        "precision": 0.8501628664495114,
+        "recall": 0.8365384615384616,
+        "f1-score": 0.8432956381260097,
+        "support": 312.0
+      },
+      "accuracy": 0.8696236559139785,
+      "macro avg": {
+        "precision": 0.8667290304787603,
+        "recall": 0.86502849002849,
+        "f1-score": 0.8658365417327402,
+        "support": 744.0
+      },
+      "weighted avg": {
+        "precision": 0.8694009924189617,
+        "recall": 0.8696236559139785,
+        "f1-score": 0.8694721713467288,
+        "support": 744.0
+      }
+    }
+  },
+  "fuente_sha256": "7f29b662dbfa903f4a2f7441cbceaeab1bc7d25792cad85185269ddf27768c39",
+  "versiones": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "sha256": {
+    "mensual.csv": "31695ec7bb4ef8787499862042d3594ab2b838805c4151eb62fa2a2daf58bf74",
+    "modelo_estatal.pkl": "e1ba979c794d03a572a532b9935b99397184ed66a1be0bade4a6500585e49d09"
+  }
+}

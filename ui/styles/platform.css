@@ -1,0 +1,427 @@
+.stApp:has(.st-key-platform_page) [data-testid="stHeader"],
+.stApp:has(.st-key-platform_page) [data-testid="stDecoration"] {
+    display: none;
+}
+
+.stApp:has(.st-key-platform_page) [data-testid="stMainBlockContainer"] {
+    max-width: none;
+    padding: 0;
+}
+
+.st-key-platform_page {
+    width: 100%;
+    background-color: var(--color-background);
+}
+
+.st-key-platform_header {
+    min-height: 72px;
+    padding: 12px clamp(22px, 5.5vw, 88px);
+    background-color: var(--color-primary);
+}
+
+.platform-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--color-white);
+    font-family: var(--font-heading);
+    font-size: clamp(23px, 2.2vw, 32px);
+    font-weight: 600;
+}
+
+.platform-brand img {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.st-key-platform_navigation button {
+    min-height: 44px;
+    padding: 8px 16px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.st-key-platform_navigation button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.st-key-platform_navigation button[data-testid="stBaseButton-primary"] {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-primary);
+}
+
+.st-key-platform_content {
+    width: 100%;
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 32px clamp(24px, 4vw, 64px) 48px;
+    box-sizing: border-box;
+}
+
+.st-key-platform_content h1 {
+    color: var(--color-primary);
+    font-size: clamp(30px, 3vw, 40px);
+}
+
+.st-key-platform_content h2 {
+    color: var(--color-primary);
+    font-size: clamp(23px, 2vw, 28px);
+}
+
+.st-key-platform_content h3 {
+    color: var(--color-primary);
+    font-size: 22px;
+}
+
+.st-key-platform_content [data-testid="stCaptionContainer"] {
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.st-key-platform_content [data-testid="stWidgetLabel"] p {
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Selectores y campos */
+.st-key-platform_content .stSelectbox [data-baseweb="select"] > div,
+.st-key-platform_content [data-baseweb="select"] > div {
+    min-height: 44px;
+    background-color: var(--color-white);
+    border: 1px solid #D7C3A8;
+    border-radius: var(--radius-sm);
+    box-shadow: none;
+    color: var(--color-text);
+}
+
+.st-key-platform_content .stSelectbox [data-baseweb="select"] > div:hover,
+.st-key-platform_content [data-baseweb="select"] > div:hover {
+    border-color: #C8AA82;
+}
+
+.st-key-platform_content .stSelectbox [data-baseweb="select"] input,
+.st-key-platform_content .stSelectbox [data-baseweb="select"] span,
+.st-key-platform_content [data-baseweb="select"] input,
+.st-key-platform_content [data-baseweb="select"] span {
+    color: var(--color-text) !important;
+    background-color: transparent !important;
+}
+
+.st-key-platform_content .stSelectbox [data-baseweb="select"] svg,
+.st-key-platform_content [data-baseweb="select"] svg {
+    fill: var(--color-secondary) !important;
+}
+
+/* Menú desplegable */
+div[role="listbox"] {
+    background-color: var(--color-white) !important;
+    border: 1px solid #D7C3A8 !important;
+    border-radius: var(--radius-sm) !important;
+    box-shadow: 0 10px 24px rgba(80, 15, 32, 0.12) !important;
+}
+
+div[role="option"] {
+    background-color: var(--color-white) !important;
+    color: var(--color-text) !important;
+}
+
+div[role="option"]:hover {
+    background-color: #F7E7D3 !important;
+    color: var(--color-primary) !important;
+}
+
+div[role="option"][aria-selected="true"] {
+    background-color: var(--color-surface) !important;
+    color: var(--color-primary) !important;
+    font-weight: 600 !important;
+}
+
+/* Botones */
+.st-key-platform_content button:not([data-testid="stBaseButton-elementToolbar"]),
+.st-key-platform_content .stDownloadButton button,
+.st-key-platform_content .stButton button {
+    min-height: 44px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+}
+
+.st-key-platform_content .stButton button,
+.st-key-platform_content .stDownloadButton button {
+    background-color: var(--color-white);
+    border: 1px solid #D7C3A8;
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.st-key-platform_content .stButton button:hover,
+.st-key-platform_content .stDownloadButton button:hover {
+    background-color: var(--color-surface);
+    border-color: #C8AA82;
+    color: var(--color-primary);
+}
+
+.st-key-platform_content button[data-testid="stBaseButton-primary"] {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.st-key-platform_content button[data-testid="stBaseButton-primary"]:hover {
+    background-color: #E3AA5D;
+    border-color: #E3AA5D;
+    color: var(--color-primary);
+}
+
+/* Métricas */
+.st-key-platform_content [data-testid="stMetric"] {
+    min-width: 0;
+    padding: 18px 20px;
+    background-color: var(--color-surface);
+    border: 1px solid #E6D4BB;
+    border-radius: var(--radius-sm);
+    box-sizing: border-box;
+}
+
+.st-key-platform_content [data-testid="stMetricLabel"] p {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    white-space: normal;
+}
+
+.st-key-platform_content [data-testid="stMetricValue"] {
+    color: var(--color-secondary);
+    font-family: var(--font-body);
+    font-size: clamp(23px, 2.4vw, 32px);
+    font-weight: 600;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.st-key-platform_content [data-testid="stMetricValue"] > div {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.st-key-analysis_metrics,
+.st-key-prediction_result,
+.st-key-prediction_advice,
+.st-key-prediction_metrics {
+    margin-top: 16px;
+}
+
+/* Gráficas y tablas */
+.st-key-platform_content [data-testid="stPlotlyChart"],
+.st-key-platform_content [data-testid="stDataFrame"] {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.st-key-platform_content [data-testid="stDataFrame"] {
+    border: 1px solid #D7C3A8;
+    border-radius: var(--radius-md);
+    overflow: visible;
+    background-color: var(--color-white);
+}
+
+.st-key-records_actions {
+    margin: 8px 0;
+}
+
+.st-key-prediction_result [data-testid="stProgress"] [role="progressbar"] > div {
+    background-color: var(--color-surface);
+}
+
+.st-key-prediction_result [data-testid="stProgress"] [role="progressbar"] > div > div {
+    background-color: var(--color-secondary);
+}
+
+/* Alertas */
+.st-key-platform_content [data-testid="stInfo"] {
+    background-color: #F6EFE6;
+    border: 1px solid #E6D4BB;
+}
+
+.st-key-platform_content [data-testid="stWarning"] {
+    background-color: #FFF4E5;
+    border: 1px solid #F2C27B;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .st-key-platform_header {
+        padding: 14px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .platform-brand {
+        font-size: 23px;
+        gap: 10px;
+    }
+
+    .platform-brand img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .st-key-platform_navigation {
+        width: 100% !important;
+        min-width: 0;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .st-key-platform_navigation button {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .st-key-platform_content {
+        padding: 24px 22px 32px;
+    }
+
+    .st-key-platform_content h1 {
+        font-size: 29px;
+    }
+
+    .st-key-platform_content h2 {
+        font-size: 24px;
+    }
+
+    .st-key-platform_content h3 {
+        font-size: 20px;
+    }
+
+    .st-key-platform_content [data-testid="stHorizontalBlock"] {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .st-key-platform_content [data-testid="stColumn"] {
+        width: 100% !important;
+        min-width: 0;
+        flex: 1 1 auto !important;
+    }
+
+    .st-key-platform_content [data-testid="stMetric"] {
+        padding: 14px 16px;
+    }
+
+    .st-key-platform_content [data-testid="stMetricValue"] {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 360px) {
+    .st-key-platform_header,
+    .st-key-platform_content {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .st-key-platform_navigation button {
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+
+    .platform-brand {
+        font-size: 21px;
+    }
+}
+
+/* Ventana modal de recomendaciones. */
+[data-testid="stDialog"] [role="dialog"] {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+}
+
+[data-testid="stDialog"] [role="dialog"] h2 {
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+[data-testid="stDialog"] [data-testid="stMarkdownContainer"] p {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+[data-testid="stDialog"] [data-testid="stCaptionContainer"] p {
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+[data-testid="stDialog"] .stButton button {
+    min-height: 44px;
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    border-radius: var(--radius-sm);
+    color: var(--color-white);
+}
+
+[data-testid="stDialog"] .stButton button:hover {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+/* Limita la altura del modal al espacio visible del dispositivo. */
+@media (max-width: 768px), (max-height: 600px) {
+    [data-testid="stDialog"] {
+        padding: 12px;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    [data-testid="stDialog"] > div:has([role="dialog"]) {
+        width: 100%;
+        max-width: 560px;
+        min-width: 0;
+        max-height: calc(100dvh - 24px);
+        margin: 0;
+        overflow: hidden;
+    }
+
+    [data-testid="stDialog"] [role="dialog"] {
+        display: flex;
+        flex-direction: column;
+        max-height: calc(100dvh - 24px);
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    [data-testid="stDialog"] [role="dialog"] h2 {
+        flex-shrink: 0;
+        font-size: 21px;
+        padding-right: 48px;
+    }
+
+    [data-testid="stDialog"] [role="dialog"] > div {
+        min-height: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    [data-testid="stDialog"] [data-testid="stMarkdownContainer"] p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}

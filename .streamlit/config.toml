@@ -1,0 +1,20 @@
+[client]
+showSidebarNavigation = false
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+
+# Tema institucional de Atlas Culture.
+[theme]
+base = "light"
+primaryColor = "#801C30"
+backgroundColor = "#FBF5EC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#242124"
+linkColor = "#801C30"
+borderColor = "#D7C3A8"
+dataframeBorderColor = "#D7C3A8"
+dataframeHeaderBackgroundColor = "#F1DEC5"
+showWidgetBorder = true
+font = "sans-serif"

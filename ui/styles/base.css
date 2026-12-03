@@ -1,0 +1,53 @@
+:root {
+    --color-primary: #500F20;
+    --color-secondary: #801C30;
+    --color-accent: #EDB66B;
+    --color-background: #FBF5EC;
+    --color-surface: #F1DEC5;
+    --color-text: #242124;
+    --color-muted: #655B58;
+    --color-white: #FFFFFF;
+    --color-success: #287A50;
+    --color-error: #B42318;
+
+    --font-body: "Inter", "Segoe UI", sans-serif;
+    --font-heading: Georgia, "Times New Roman", serif;
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --content-width: 1280px;
+}
+
+.stApp {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.5;
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.stApp button,
+.stApp input,
+.stApp textarea,
+.stApp select {
+    font-family: var(--font-body);
+}
+
+.stButton button,
+.stFormSubmitButton button {
+    min-height: 44px;
+    border-radius: var(--radius-sm);
+}
+
+.stApp :focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--color-white);
+}
